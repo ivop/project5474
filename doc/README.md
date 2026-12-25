@@ -66,6 +66,10 @@ or build one yourself from (scrap) pieces of wood, like this:
 
 [![](img/wooden-copy-stand-thumb.jpg)](img/wooden-copy-stand.jpg)
 
+The shape is the same as [this aluminium](reprostativ-copy-stand-v5-instructions.pdf) version.
+I happened to have the steel angles already, and some scrap wood from an old project.
+The only thing I bought was the DM-55 Quick Release Plate. 
+
 ___
 ## Stitching
 
