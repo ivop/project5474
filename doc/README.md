@@ -51,7 +51,15 @@ Plan:
 * M42 to Four-Thirds (4/3) adapter (**not** micro four-thirds)
 * Vertical stand for camera
 * XY-Z micrometer stage
-* Maybe DIY coaxial beam splitter and LED flashlight
+* Maybe DIY coaxial beam splitter and LED light
+
+Cheaper:
+* Olympus E-420 Four-Thirds camera
+* 40mm-150mm and 14mm-42mm kit lenses
+* 58mm (male) - 58mm (male) Macro Coupler Reverse Adapter Ring
+
+Then connect as 150mm : 14mm for 10.71 magnification. Proven to work correctly without visible vignetting.
+Working distance is 3.87 cm so there's plenty of room for lighting from the side.
 
 ___
 ## Stitching
