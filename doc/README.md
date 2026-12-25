@@ -70,6 +70,7 @@ The shape is the same as [this aluminium](reprostativ-copy-stand-v5-instructions
 I happened to have the steel angles already, and some scrap wood from an old project.
 The only thing I bought was the DM-55 Quick Release Plate, which is screwed to a _separate_ piece of wood so it can be freely moved up and down and clamped with a steel screw clamp.
 Final adjustment to focus is done with DM-55.
+The only thing still needed is a 40mm XYZ stage, which'll set me back around €100-€150.
 
 ___
 ## Stitching
