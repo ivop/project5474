@@ -30,9 +30,10 @@ And here are some of my own [musings on reverse engineering](doc).
 
 Recent additions:
 * [new pinout diagrams](devices/pinout)
-* [7405 TI 7130 annotation plus schematic](devices/05.md)
-* [5420 NS 8830 annotation plus schematic](devices/20.md)
-* [5445 TI 0404 annotation plus schematic](devices/45.md)
+* [7405 TI 7130 annotation, schematic](devices/05.md)
+* [5420 NS 8830 annotation, schematic](devices/20.md)
+* [5445 TI 0404 annotation, schematic](devices/45.md)
+* [5408 NS 9911 annotation, schematic, ltspice simulation](devices/08.md)
 
 ## Devices
 
