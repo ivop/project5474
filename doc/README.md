@@ -61,6 +61,11 @@ Cheaper:
 Then connect as camera : 150mm : ring : 14mm for circa 10.71 times magnification. Proven to work correctly without visible vignetting.
 Working distance is 3.87 cm so there's plenty of room for lighting from the side.
 
+For a cheap copy stand (professional options are €200,= and up), you can get a DIY kit from [dold-mechatronk](https://www.dold-mechatronik.de/Reprostativ-V5-Bausatz)
+or build one yourself from (scrap) pieces of wood, like this:
+
+[![](img/wooden-copy-stand-thumb.jpg)](img/wooden-copy-stand.jpg)
+
 ___
 ## Stitching
 
