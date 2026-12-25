@@ -58,7 +58,7 @@ Cheaper:
 * 40mm-150mm and 14mm-42mm kit lenses
 * 58mm (male) - 58mm (male) Macro Coupler Reverse Adapter Ring
 
-Then connect as 150mm : 14mm for 10.71 magnification. Proven to work correctly without visible vignetting.
+Then connect as camera : 150mm : ring : 14mm for circa 10.71 times magnification. Proven to work correctly without visible vignetting.
 Working distance is 3.87 cm so there's plenty of room for lighting from the side.
 
 ___
